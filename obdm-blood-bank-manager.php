@@ -3,7 +3,7 @@
  * Plugin Name: Obydullah Blood Bank Manager
  * Plugin URI: https://obydullah.com/project/blood-donation-management-system-a-complete-wordpress-solution
  * Description: Complete blood donation management system with donor registration, donation requests, blood bank listings, and compatibility matching.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: Shaik Obydullah
  * Author URI: https://obydullah.com
  * Text Domain: obydullah-blood-bank-manager
