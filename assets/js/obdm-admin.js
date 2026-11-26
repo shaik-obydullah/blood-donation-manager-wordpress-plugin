@@ -13,7 +13,7 @@ jQuery(document).ready(function($) {
         e.preventDefault();
 
         var $code = $(this);
-        var text = $.trim($code.text());
+        var text = $code.text().trim();
         var original = $code.text();
         var copied = $code.attr('data-obdm-copied') || 'Copied!';
 
