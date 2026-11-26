@@ -45,7 +45,7 @@ if (version_compare(PHP_VERSION, '8.0', '<')) {
     return;
 }
 
-define('OBDM_VERSION', '1.0.0');
+define('OBDM_VERSION', '1.0.1');
 define('OBDM_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('OBDM_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('OBDM_PLUGIN_BASENAME', plugin_basename(__FILE__));
