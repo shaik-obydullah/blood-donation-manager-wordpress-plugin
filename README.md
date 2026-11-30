@@ -215,12 +215,12 @@ blood-donation-theme/
 
 ## Changelog
 
-### 1.0.1 (2026-11-26)
+### 1.0.1
 
 - Replaced deprecated `jQuery.trim()` with native `String.trim()` for jQuery 4 compatibility
 - Tested up to WordPress 7.2
 
-### 1.0.0 (2024-01-01)
+### 1.0.0
 
 - Initial release
 - Donor registration system
