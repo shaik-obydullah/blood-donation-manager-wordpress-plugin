@@ -43,12 +43,6 @@ A complete WordPress-based blood donation management platform with donor registr
 | **REST API**             | WordPress REST API support for custom post types                                 |
 | **Security**             | Nonces, prepared statements, input sanitization                                  |
 
-## Screenshots
-
-| Dashboard                                                                      | Donor Registration                                                               | Blood Requests                                                                           |
-| ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| ![Dashboard](https://via.placeholder.com/400x300/c62828/ffffff?text=Dashboard) | ![Donor Form](https://via.placeholder.com/400x300/1565c0/ffffff?text=Donor+Form) | ![Blood+Requests](https://via.placeholder.com/400x300/2e7d32/ffffff?text=Blood+Requests) |
-
 ## Installation
 
 ### Method 1: Install from WordPress.org (Recommended)
@@ -57,8 +51,6 @@ A complete WordPress-based blood donation management platform with donor registr
 2. Search for **Obydullah Blood Bank Manager**
 3. Click **Install Now**, then **Activate**
 4. Configure settings at **Blood Donation Management > Settings**
-
-Or download the ZIP directly: https://wordpress.org/plugins/obydullah-blood-bank-manager/
 
 ### Method 2: Manual Installation
 
