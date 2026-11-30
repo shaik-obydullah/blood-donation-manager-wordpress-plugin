@@ -10,18 +10,6 @@
 ![License](https://img.shields.io/badge/License-GPL%20v2-green)
 ![Version](https://img.shields.io/badge/Version-1.0.1-red)
 
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
-![PHPStan](https://img.shields.io/badge/PHPStan-Level%204-yellow)
-![WPCS](https://img.shields.io/badge/WordPress-Coding%20Standards-blue)
-![Responsive](https://img.shields.io/badge/Mobile-Responsive-teal)
-![AJAX](https://img.shields.io/badge/AJAX-Powered-orange)
-
-![Donor Registration](https://img.shields.io/badge/Donor%20Registration-Supported-brightgreen)
-![Blood Requests](https://img.shields.io/badge/Blood%20Requests-Supported-brightgreen)
-![Blood Banks](https://img.shields.io/badge/Blood%20Banks-Supported-brightgreen)
-![Email Notifications](https://img.shields.io/badge/Email%20Notifications-Supported-brightgreen)
-![Blood Compatibility](https://img.shields.io/badge/Blood%20Compatibility-Supported-brightgreen)
-
 ---
 
 ## Overview
