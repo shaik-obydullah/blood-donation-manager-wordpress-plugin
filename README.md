@@ -1,20 +1,19 @@
 # Blood Donation Manager
 
 [![Download from WordPress.org](https://img.shields.io/badge/Download-WordPress.org-%230645ad?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-blood-bank-manager/)
-
-📌 **Download the latest stable release:** https://wordpress.org/plugins/obydullah-blood-bank-manager/
-
-![WordPress](https://img.shields.io/badge/WordPress-7.2%2B-blue?logo=wordpress&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-8.5%2B-purple?logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-5.6%2B-orange?logo=mysql&logoColor=white)
-![License](https://img.shields.io/badge/License-GPL%20v2-green)
-![Version](https://img.shields.io/badge/Version-1.0.1-red)
+![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-7.2-21759B?logo=wordpress&logoColor=white)
+![License](https://img.shields.io/badge/License-GPLv2-orange)
+![Version](https://img.shields.io/badge/Version-1.0.1-informational)
 
 ---
 
 ## Overview
 
 A complete WordPress-based blood donation management platform with donor registration, donation requests, blood bank listings, and automatic blood type compatibility matching. Connect donors with those in need and save lives.
+
+- **Version:** 1.0.1
+- **Requires:** WordPress 6.5+, PHP 8.0+
 
 ## Features
 
