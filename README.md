@@ -4,8 +4,8 @@
 
 📌 **Download the latest stable release:** https://wordpress.org/plugins/obydullah-blood-bank-manager/
 
-![WordPress](https://img.shields.io/badge/WordPress-6.4%2B-blue?logo=wordpress&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-8.0%2B-purple?logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-7.2%2B-blue?logo=wordpress&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.5%2B-purple?logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-5.6%2B-orange?logo=mysql&logoColor=white)
 ![License](https://img.shields.io/badge/License-GPL%20v2-green)
 ![Version](https://img.shields.io/badge/Version-1.0.1-red)
