@@ -7,7 +7,7 @@
  * Author: Shaik Obydullah
  * Author URI: https://obydullah.com
  * Text Domain: obydullah-blood-bank-manager
- * Requires at least: 6.2
+ * Requires at least: 6.5
  * Requires PHP: 8.0
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html

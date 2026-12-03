@@ -205,13 +205,6 @@ blood-donation-theme/
 └── comments.php
 ```
 
-## Requirements
-
-- PHP 8.0 or higher
-- MySQL 5.6 or higher
-- WordPress 6.4 or higher
-- Apache 2.4+ or Nginx 1.18+
-
 ## Changelog
 
 ### 1.0.1
